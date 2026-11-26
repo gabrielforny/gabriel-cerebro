@@ -7,12 +7,48 @@
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
-    { "query": "path:00-Central", "color": { "a": 1, "rgb": 16777215 } },
-    { "query": "path:10-Empresa", "color": { "a": 1, "rgb": 14329120 } },
-    { "query": "path:20-Agentes", "color": { "a": 1, "rgb": 2600544 } },
-    { "query": "path:30-Dev", "color": { "a": 1, "rgb": 5431473 } },
-    { "query": "path:40-Marketing", "color": { "a": 1, "rgb": 15277667 } },
-    { "query": "path:50-Trafego", "color": { "a": 1, "rgb": 15105570 } }
+    {
+      "query": "path:00-Central",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "path:10-Empresa",
+      "color": {
+        "a": 1,
+        "rgb": 14329120
+      }
+    },
+    {
+      "query": "path:20-Agentes",
+      "color": {
+        "a": 1,
+        "rgb": 2600544
+      }
+    },
+    {
+      "query": "path:30-Dev",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
+    },
+    {
+      "query": "path:40-Marketing",
+      "color": {
+        "a": 1,
+        "rgb": 15277667
+      }
+    },
+    {
+      "query": "path:50-Trafego",
+      "color": {
+        "a": 1,
+        "rgb": 15105570
+      }
+    }
   ],
   "collapse-display": true,
   "showArrow": false,
@@ -25,5 +61,5 @@
   "linkStrength": 1,
   "linkDistance": 250,
   "scale": 1,
-  "close": false
+  "close": true
 }
